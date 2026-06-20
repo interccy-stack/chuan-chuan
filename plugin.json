@@ -1,0 +1,32 @@
+{
+  "id": "chuan-chuan",
+  "name": "串串 — 智能体操控网页AI",
+  "version": "2.0.0",
+  "type": "general",
+  "description": "让AI操控AI：智能体通过 browser_use 工具操控豆包/通义千问/Kimi/文心一言/ChatGPT等网页版AI。零API Key，零自建浏览器，纯系统内置方案。",
+  "description_i18n": {
+    "zh-CN": "智能体通过内置 browser_use 工具操控网页AI。支持豆包/通义千问/Kimi/文心一言/ChatGPT。零API Key，零配置，开箱即用。",
+    "zh-TW": "智能體通過內建 browser_use 工具操控網頁AI。支援豆包/通義千問/Kimi/文心一言/ChatGPT。零API Key，零設定，開箱即用。",
+    "en-US": "Agent controls web AI via built-in browser_use tool. Supports Doubao/Tongyi/Kimi/Wenxin/ChatGPT. Zero API keys, zero config, ready to use.",
+    "ja-JP": "エージェントが内蔵browser_useツールでウェブAIを操作。豆包/通義千問/Kimi/文心一言/ChatGPT対応。APIキー不要、設定不要。",
+    "ko-KR": "에이전트가 내장 browser_use 도구로 웹 AI를 제어합니다. Doubao/Tongyi/Kimi/Wenxin/ChatGPT 지원. API 키 없음, 설정 없음."
+  },
+  "author": "CloudPaw Team",
+  "entry": {
+    "backend": "plugin.py",
+    "frontend": "frontend/dist/index.js"
+  },
+  "dependencies": [
+    "httpx>=0.27.0"
+  ],
+  "min_version": "1.1.10",
+  "menu": {
+    "label": "串串",
+    "icon": "🍢",
+    "description": "智能体通过 browser_use 操控网页AI。零API Key，零配置。"
+  },
+  "meta": {
+    "category": "productivity",
+    "tags": ["browser-automation", "agent-orchestration", "ai-collaboration", "browser_use"]
+  }
+}
